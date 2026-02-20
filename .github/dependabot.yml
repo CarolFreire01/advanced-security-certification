@@ -1,0 +1,7 @@
+version: 2
+
+updates:
+  - package-ecosystem: "maven" #use based on your programming language
+    directory: "/"
+    schedule:
+      interval: weekly #starts with weekly updates to avoid alert fatigue.

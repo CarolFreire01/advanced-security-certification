@@ -1,0 +1,11 @@
+| Ecosystem        | Used for                |
+| ---------------- | ----------------------- |
+| `npm`            | Node.js / JavaScript    |
+| `pip`            | Python                  |
+| `maven`          | Java                    |
+| `gradle`         | Java / Kotlin           |
+| `nuget`          | .NET                    |
+| `composer`       | PHP                     |
+| `bundler`        | Ruby                    |
+| `docker`         | Dockerfiles             |
+| `github-actions` | GitHub Actions versions |
